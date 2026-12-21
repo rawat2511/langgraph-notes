@@ -1,0 +1,9 @@
+langchain-core
+langchain-openai
+dotenv
+langgraph
+langchain-community
+duckduckgo-search
+wikipedia
+langchain
+rich
